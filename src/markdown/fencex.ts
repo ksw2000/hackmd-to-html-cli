@@ -31,7 +31,7 @@ export function parseFenceCodeParams(lang: string): Map<string, any> {
                     val = val.substring(1, val.length - 1)
                 }
                 if (id === 'class') {
-                    if (params.get('class')) params.set('class', [])
+                    if (!params.get('class')) params.set('class', [])
                     params.set('class', params.get('class').concat(val))
                 } else {
                     params.set(id, val)
@@ -40,7 +40,7 @@ export function parseFenceCodeParams(lang: string): Map<string, any> {
         })
     }
 
-    // convert "true" (string) to true (boolean) 
+    // convert "true" (string) to true (boolean)
     params.forEach((val, key) => {
         if (val === 'true') {
             params.set(key, true)

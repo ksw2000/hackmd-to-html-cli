@@ -31,4 +31,11 @@ test('test parseFenceCodeParams()', () => {
     parsed = parseFenceCodeParams(`{title="horizontal, 6 frets", type="h6"}`)
     expect(parsed.get("title")).toBe("horizontal, 6 frets")
     expect(parsed.get("type")).toBe("h6")
+
+    // Issue 143: parseFenceCodeParams crashed when parsing "class" attributes
+    parsed = parseFenceCodeParams('{class="foo"}');
+    expect(parsed.get("class")).toStrictEqual(["foo"]);
+
+    parsed = parseFenceCodeParams('{class="foo" class="bar"}');
+    expect(parsed.get("class")).toStrictEqual(["foo", "bar"]);
 });
