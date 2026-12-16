@@ -84,6 +84,10 @@ export class Converter {
      * ```
      */
     public render(markdown: string): ConvertedResult {
+        // Issue 143: Reset metadata to prevent metadata from the previous render from leaking.
+        // c.render("---\ntitle: A\nlang: zh-TW\n---\n# a").metadata
+        // c.render("# b").metadata ----> May leak if metadata is not reset.
+        this.metadata = undefined;
         const main = this.md.render(markdown)
         return {
             main: main,
