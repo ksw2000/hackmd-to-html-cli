@@ -1,7 +1,7 @@
 import YAML from 'yaml'
 import MarkdownIt, { Token, StateBlock } from "markdown-it"
 
-// modified from 
+// modified from
 // https://github.com/flaviotordini/markdown-it-yaml
 
 const tokenType = 'yaml_metadata'
@@ -66,7 +66,7 @@ export function MarkdownItYAMLMetadata(md: MarkdownIt, callback: (metadata: Meta
     function renderer(tokens: Token[], idx: number, _options: MarkdownIt.Options, _evn: any): string {
         const token = tokens[idx]
         if (callback) {
-            const data = YAML.parse(token.content)
+            const data = YAML.parse(token.content) || {}
             callback({
                 title: data.title ?? '',
                 lang: data.lang ?? '',

@@ -1,7 +1,7 @@
 import MarkdownIt, { StateCore, Token } from 'markdown-it'
 import { MyToken } from './token'
 
-// modified from 
+// modified from
 // https://github.com/mcecot/markdown-it-checkbox
 export function MarkdownItCheckbox(md: MarkdownIt) {
     let lastId = 0
@@ -32,7 +32,7 @@ export function MarkdownItCheckbox(md: MarkdownIt) {
     }
 
     function splitTextToken(token: Token): Token[] | null {
-        const matches = token.content.match(/\[(X|\s|_|-)\]\s(.*)/i)
+        const matches = token.content.match(/^\s*\[(X|\s)\]\s(.*)/i)
         if (matches === null) {
             return null
         }
@@ -49,24 +49,21 @@ export function MarkdownItCheckbox(md: MarkdownIt) {
 
     function checkbox(state: StateCore): void {
         const blockTokens = state.tokens
-        const l = blockTokens.length
         let k = -1
-        for (let j = 0; j < l; j++) {
-            if (blockTokens[j]!.type === 'list_item_open') {
+        for (let j = 0; j < blockTokens.length; j++) {
+            if (blockTokens[j].type === 'list_item_open') {
                 k = j
             }
-            if (blockTokens[j]!.type !== 'inline') {
+            if (blockTokens[j].type !== 'inline') {
                 continue
             }
-            let tokens = blockTokens[j]!.children!
+            let tokens = blockTokens[j].children!
             for (let i = tokens.length - 1; i >= 0; i--) {
                 const newTokens = splitTextToken(tokens[i]!)
-                if (newTokens !== null) {
+                if (newTokens !== null && k != -1) {
                     tokens = md.utils.arrayReplaceAt(tokens, i, newTokens)
-                    blockTokens[j]!.children = tokens
-                    if (k !== -1) {
-                        blockTokens[k]!.attrs = [['class', 'task-list-item']]
-                    }
+                    blockTokens[j].children = tokens
+                    blockTokens[k].attrs = [['class', 'task-list-item']]
                 }
             }
         }
