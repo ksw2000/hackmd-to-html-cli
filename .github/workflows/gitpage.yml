@@ -1,4 +1,4 @@
-name: CI
+name: generate git page
 
 on:
   workflow_dispatch:
