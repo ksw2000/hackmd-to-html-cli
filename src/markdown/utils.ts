@@ -51,4 +51,4 @@ export function reverseEscapeHtml(str: string): string {
       return str.replace(HTML_UNESCAPE_REPLACE_RE, replaceEscapedChar);
     }
     return str;
-  }  
+  }

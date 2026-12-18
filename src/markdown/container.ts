@@ -3,7 +3,7 @@ import MarkdownIt, { Renderer, StateBlock, Token } from "markdown-it"
 
 const names = ['success', 'info', 'warning', 'danger', 'spoiler']
 
-// modified from 
+// modified from
 // https://github.com/markdown-it/markdown-it-container
 export function MarkdownItContainer(md: MarkdownIt, _options: MarkdownIt.Options) {
   // eslint-disable-next-line @typescript-eslint/no-explicit-any

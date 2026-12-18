@@ -1,4 +1,4 @@
-// modified from 
+// modified from
 // https://github.com/hackmdio/codimd/tree/e00eaa82a98423b9eeb904b9c9fc8fc939f9f6e6/public/js/lib/renderer/fretboard
 import { escapeHtml } from './utils'
 
@@ -30,7 +30,7 @@ const stringX = `<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xli
 <path fill="#27AAE1" d="M51.067,41.831L41.236,32l9.831-9.831c-1.365-2.087-3.149-3.871-5.236-5.236L36,26.764l-9.831-9.831c-2.087,1.365-3.871,3.149-5.236,5.236L30.764,32l-9.831,9.831c1.365,2.087,3.149,3.871,5.236,5.236L36,37.236l9.831,9.831C47.918,45.702,49.702,43.918,51.067,41.831z"/>
 </svg>`
 const numberSVG = [
-    // 1 
+    // 1
     `<svg width="72px" height="88px" viewBox="0 0 72 88" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
         <!-- Generator: Sketch 61.2 (89653) - https://sketch.com -->
         <title>Rectangle</title>
@@ -73,7 +73,7 @@ const numberSVG = [
             <rect id="Rectangle" x="0" y="0" width="72" height="88"></rect>
         </g>
     </svg>`,
-    // 5 
+    // 5
     `<?xml version="1.0" encoding="UTF-8"?>
     <svg width="72px" height="88px" viewBox="0 0 72 88" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
         <!-- Generator: Sketch 61.2 (89653) - https://sketch.com -->
@@ -142,7 +142,7 @@ const numberHSVG = [
             <rect id="Rectangle" x="0" y="0" width="96" height="72"></rect>
         </g>
     </svg>`,
-    // 2 
+    // 2
     `<?xml version="1.0" encoding="UTF-8"?>
     <svg width="96px" height="72px" viewBox="0 0 96 72" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
         <!-- Generator: Sketch 61.2 (89653) - https://sketch.com -->
@@ -164,7 +164,7 @@ const numberHSVG = [
             <rect id="Rectangle" x="0.1201773" y="0.89003138" width="96" height="72"></rect>
         </g>
     </svg>`,
-    // 4 
+    // 4
     `<?xml version="1.0" encoding="UTF-8"?>
     <svg width="96px" height="72px" viewBox="0 0 96 72" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
         <!-- Generator: Sketch 61.2 (89653) - https://sketch.com -->

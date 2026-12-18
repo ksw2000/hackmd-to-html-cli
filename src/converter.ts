@@ -64,7 +64,7 @@ export class Converter {
 
     /**
      * @param markdown markdown text
-     * 
+     *
      * @returns ConvertedResult contains `main` and `metadata`
      *
      * ```
@@ -72,7 +72,7 @@ export class Converter {
      *       main: string;        // generated html text
      *       metadata: Metadata;  // parsed metadata
      * }
-     * 
+     *
      * Metadata {
      *       title: string;
      *       description: string;

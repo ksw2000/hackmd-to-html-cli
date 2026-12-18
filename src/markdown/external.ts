@@ -11,7 +11,7 @@ const webMap = new Map<string, string>([
   ['figma', 'iframe'],
 ])
 
-// modified from 
+// modified from
 // https://github.com/markdown-it/markdown-it-container
 export function MarkdownItExternal(md: MarkdownIt) {
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -64,12 +64,12 @@ export function MarkdownItExternal(md: MarkdownIt) {
   // {%pdf https://www.w3.org/TR/WAI-WEBCONTENT/wai-pageauth.pdf %}
 
   // type 2
-  // {%pdf https://www.w3.org/TR/WAI-WEBCONTENT/wai-pageauth.pdf 
+  // {%pdf https://www.w3.org/TR/WAI-WEBCONTENT/wai-pageauth.pdf
   // %}
 
   // type 3
-  // {%pdf 
-  // https://www.w3.org/TR/WAI-WEBCONTENT/wai-pageauth.pdf 
+  // {%pdf
+  // https://www.w3.org/TR/WAI-WEBCONTENT/wai-pageauth.pdf
   // %}
 
   interface external {
