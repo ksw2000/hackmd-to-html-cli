@@ -78,3 +78,7 @@
 
 + `v2.0.1`
     + Update dependencies
+
++ `v2.1.0`
+    + Bug fixed: issue #143
+    + Update dependencies
